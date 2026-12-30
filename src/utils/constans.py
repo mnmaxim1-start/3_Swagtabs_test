@@ -1,0 +1,8 @@
+TRUELOGIN = 'standard_user'
+TRUEPASSWORD = 'secret_sauce'
+FALSEPASSWORD = 'secret_1'
+BLOCKLOGIN = 'locked_out_user'
+LOGINUSER = 'performance_glitch_user'
+BLOCK_TEXT = 'Epic sadface: Sorry, this user has been locked out.'
+CANCEL_TEXT = 'Epic sadface: Username and password do not match any user in this service'
+EMPTY_TEXT = 'Epic sadface: Username is required'
